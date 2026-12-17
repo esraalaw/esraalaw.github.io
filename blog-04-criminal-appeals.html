@@ -227,6 +227,16 @@ a.post:hover{border-color:var(--gold-l);transform:translateY(-2px)}
   .art li{font-size:15px}
   .ctabox{margin:0 14px 44px}
 }
+/* related articles */
+.relsec{background:var(--navy2);border-top:1px solid rgba(198,165,106,.35);padding:54px 0}
+.relgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0 20px}
+.relcard{display:block;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.03);border:1.5px solid rgba(198,165,106,.45);border-radius:14px;padding:18px 20px;line-height:1.85;transition:border-color .2s,background .2s}
+.relcard:hover,.relcard:focus{border-color:var(--gold-l);background:rgba(198,165,106,.10)}
+.relcard span{display:block;font-size:12.5px;color:var(--gold-d);letter-spacing:.4px;margin-bottom:6px}
+.relcard strong{display:block;color:var(--gold-xl);font-size:16px;font-weight:700;font-family:'Noto Kufi Arabic',sans-serif}
+.relall{text-align:center;margin-top:4px}
+.relall a{color:var(--gold-l);text-decoration:none;font-size:15px;border-bottom:1px solid rgba(198,165,106,.5);padding-bottom:2px}
+@media screen and (max-width:760px){.relgrid{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -256,6 +266,10 @@ a.post:hover{border-color:var(--gold-l);transform:translateY(-2px)}
  "url": "https://esraalaw.github.io/blog-04-criminal-appeals.html"
 }
 </script>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="icon-96.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute">
@@ -373,6 +387,13 @@ a.post:hover{border-color:var(--gold-l);transform:translateY(-2px)}
   <p>مكتب الأستاذة إسراء عبد الوهاب المحامية — استشارات ودعاوى مدنية وجنائية.</p>
   <a class="btn" href="https://wa.me/201020581020" target="_blank" rel="noopener">احجز استشارتك</a>
 </div>
+
+
+<section class="relsec"><div class="wrap">
+<h2 class="t center">مقالات ذات صلة</h2>
+<div class="relgrid"><a class="relcard" href="blog-03-pretrial-detention.html"><span>مقال</span><strong>الحبس الاحتياطي: شروطه ومدده وحقوق المحبوس</strong></a><a class="relcard" href="blog-01-investigation-summons.html"><span>مقال</span><strong>ماذا أفعل إذا استُدعيت للتحقيق؟</strong></a><a class="relcard" href="blog-02-police-report.html"><span>مقال</span><strong>البلاغ للشرطة: كيف تقدمه وما حقوقك؟</strong></a></div>
+<p class="relall"><a href="blog.html">كل المقالات ←</a></p>
+</div></section>
 
 <footer>
   <div class="socials">
